@@ -4,7 +4,8 @@
 <h4>Full stack web and mobile developer based in Kisangani, DR Congo. I turn paper ledgers into apps that work even when the network drops.</h4>
 
 - 📫 How to reach me : [**WhatsApp**](https://wa.me/243827653241)
-- 📄 My projects : [**VersementFacile**](https://versementfacile.vercel.app/) · [**Ituri Airlines**](https://siteairline.vercel.app/) · [**Boyoma Zando**](https://boyomazando.vercel.app/) · [**DGIPT**](https://dgipt-5k46.vercel.app/)
+- 📄 My personal website : [**jeremiefazili.vercel.app**](https://jeremiefazili.vercel.app)
+- 💻 My projects : [**VersementFacile**](https://versementfacile.vercel.app/) · [**Ituri Airlines**](https://siteairline.vercel.app/) · [**Boyoma Zando**](https://boyomazando.vercel.app/) · [**DGIPT**](https://dgipt-5k46.vercel.app/)
 
 <br/>
 <h3> 🤝 &nbsp;Connect with me : </h3>
