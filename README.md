@@ -5,7 +5,6 @@
 
 - 📫 How to reach me : [**WhatsApp**](https://wa.me/243827653241)
 - 📄 My personal website : [**jeremiefazili.vercel.app**](https://jeremiefazili.vercel.app)
-- 💻 My projects : [**VersementFacile**](https://versementfacile.vercel.app/) · [**Ituri Airlines**](https://siteairline.vercel.app/) · [**Boyoma Zando**](https://boyomazando.vercel.app/) · [**DGIPT**](https://dgipt-5k46.vercel.app/)
 
 <br/>
 <h3> 🤝 &nbsp;Connect with me : </h3>
