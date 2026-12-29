@@ -1,7 +1,7 @@
 <h1>Hello 👋, I'm Jérémie Fazili</h1>
 <br/>
 <h3> 👔 &nbsp;About me : </h3>
-<h4>Full stack web and mobile developer based in Kisangani, DR Congo. I turn paper ledgers into apps that work even when the network drops.</h4>
+<h4>Full stack web and mobile developer based in Kisangani, DR Congo. I design useful digital products and support teams through their digital transformation.</h4>
 
 - 📫 How to reach me : [**WhatsApp**](https://wa.me/243827653241)
 - 📄 My personal website : [**jeremiefazili.vercel.app**](https://jeremiefazili.vercel.app)
